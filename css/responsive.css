@@ -1,0 +1,176 @@
+/* ============================================================================
+   RESPONSIVE DESIGN
+   ============================================================================ */
+
+/* ============================================
+   TABLETTES (max-width: 768px)
+   ============================================ */
+@media screen and (max-width: 768px) {
+    .header__title {
+        font-size: var(--font-size-4xl);
+    }
+    
+    .header__container {
+        position: relative;
+    }
+    
+    .menu-toggle {
+        display: block;
+    }
+    
+    .main-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--color-bg-secondary);
+        border-bottom: 1px solid var(--color-border);
+        transform: translateY(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: transform var(--transition-base), opacity var(--transition-base), visibility var(--transition-base);
+        z-index: var(--z-index-dropdown);
+        padding: var(--spacing-md) var(--spacing-xl);
+    }
+    
+    .main-nav.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    .main-nav__list {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        width: 100%;
+    }
+    
+    .main-nav__link {
+        padding: var(--spacing-md) var(--spacing-md);
+    }
+    
+    .main-nav__link--active::after {
+        display: none;
+    }
+    
+    .main-nav__link--active {
+        background-color: var(--color-primary-light);
+        border-radius: var(--border-radius-sm);
+    }
+    
+    .category-header {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+    
+    .category-header__title {
+        font-size: var(--font-size-3xl);
+    }
+    
+    .category-header__description {
+        font-size: var(--font-size-base);
+    }
+
+    .videos-section__grid,
+    .loading-container .videos-section__grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: var(--spacing-lg);
+    }
+
+    .video-card__image,
+    .skeleton-image {
+        height: 160px;
+    }
+}
+
+/* ============================================
+   MOBILE (max-width: 480px)
+   ============================================ */
+@media screen and (max-width: 480px) {
+    .header {
+        padding: var(--spacing-md) var(--spacing-md);
+    }
+    
+    .header__logo {
+        align-items: center;
+    }
+
+    .header__title {
+        font-size: var(--font-size-3xl);
+    }
+
+    .header__subtitle {
+        font-size: var(--font-size-base);
+    }
+
+    .search-section {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+
+    .search-form__input {
+        padding: 0.8rem 2.5rem 0.8rem 1.2rem;
+    }
+
+    .videos-section {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+
+    .videos-section__grid,
+    .loading-container .videos-section__grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    .video-card__image,
+    .skeleton-image {
+        height: 200px;
+    }
+
+    .video-card__content {
+        padding: 1.2rem;
+    }
+
+    .video-card__title {
+        font-size: var(--font-size-base);
+    }
+    
+    .category-header {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+    
+    .category-header__title {
+        font-size: 1.8rem;
+    }
+    
+    .category-header__description {
+        font-size: 0.95rem;
+    }
+
+    .footer {
+        padding: var(--spacing-lg) var(--spacing-md);
+    }
+
+    .scroll-to-top {
+        bottom: var(--spacing-md);
+        right: var(--spacing-md);
+        width: 44px;
+        height: 44px;
+    }
+}
+
+/* ============================================
+   GRAND ÉCRAN (min-width: 1200px)
+   ============================================ */
+@media screen and (min-width: 1200px) {
+    .videos-section__grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* ============================================
+   TRÈS GRAND ÉCRAN (min-width: 1400px)
+   ============================================ */
+@media screen and (min-width: 1400px) {
+    .videos-section__grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}

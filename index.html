@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DMWM - Plateforme de consultation des vidéos de Serigne Moustapha Sy">
+    <title>DMWM - Plateforme Vidéo</title>
+
+    <!-- Préchargement des ressources critiques -->
+    <link rel="preload" href="css/variables.css" as="style">
+    <link rel="preload" href="css/base.css" as="style">
+    <link rel="preload" href="css/components.css" as="style">
+    <link rel="preload" href="css/animations.css" as="style">
+    <link rel="preload" href="css/responsive.css" as="style">
+
+    <!-- Feuilles de style -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Google Fonts pour typographie chaleureuse -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Préchargement du JavaScript -->
+    <link rel="preload" href="js/app.js" as="script">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <h1 class="header__title">DMWM</h1>
+                <p class="header__subtitle">Plateforme Vidéo</p>
+            </div>
+            <nav class="main-nav" aria-label="Navigation principale">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item">
+                        <a href="index.html" class="main-nav__link main-nav__link--active">Accueil</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a href="gamou.html" class="main-nav__link">Gamou</a>
+                    </li>
+                    <li class="main-nav__item">
+                        <a href="ziar.html" class="main-nav__link">Ziar</a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Menu" aria-expanded="false">
+                <span class="menu-toggle__hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- Search Bar Section -->
+        <section class="search-section">
+            <div class="search-section__wrapper">
+                <form role="search" aria-label="Rechercher des vidéos" class="search-form">
+                    <input
+                        type="text"
+                        id="search-input"
+                        class="search-form__input"
+                        placeholder="Rechercher des vidéos..."
+                        aria-label="Rechercher des vidéos"
+                        autocomplete="off"
+                    >
+                    <span class="search-form__icon" aria-hidden="true">🔍</span>
+                </form>
+            </div>
+        </section>
+
+        <!-- Video Grid Section -->
+        <section class="videos-section" aria-label="Vidéos">
+            <div class="videos-section__header">
+                <p class="videos-section__count" id="videos-count" aria-live="polite">Chargement...</p>
+            </div>
+            <div class="videos-section__grid">
+                <!-- Les vidéos seront chargées dynamiquement depuis l'API YouTube -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" aria-label="Retour en haut de la page" title="Retour en haut">
+        <span class="scroll-to-top__icon" aria-hidden="true">↑</span>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p class="footer__text">&copy; 2025 DMWM - Plateforme Vidéo. Tous droits réservés.</p>
+    </footer>
+
+    <!-- Script pour l'API YouTube -->
+    <script src="js/app.js"></script>
+</body>
+</html>

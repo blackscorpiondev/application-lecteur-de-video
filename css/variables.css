@@ -1,0 +1,108 @@
+/* ============================================================================
+   VARIABLES CSS - Design System
+   ============================================================================ */
+
+:root {
+    /* Couleurs principales */
+    --color-primary: #e50914;
+    --color-primary-hover: #f40612;
+    --color-primary-light: rgba(229, 9, 20, 0.2);
+    
+    /* Couleurs de fond */
+    --color-bg-primary: #0f0f0f;
+    --color-bg-secondary: #141414;
+    --color-bg-tertiary: #181818;
+    --color-bg-quaternary: #1a1a1a;
+    --color-bg-input: #222222;
+    --color-bg-input-focus: #2a2a2a;
+    
+    /* Couleurs de texte */
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #e3e3e3;
+    --color-text-tertiary: #b3b3b3;
+    --color-text-quaternary: #888888;
+    --color-text-muted: #777777;
+    --color-text-disabled: #555555;
+    
+    /* Couleurs de bordure */
+    --color-border: #333333;
+    
+    /* Couleurs d'état */
+    --color-error: #e74c3c;
+    --color-success: #27ae60;
+    --color-warning: #f1c40f;
+    --color-info: #3498db;
+    
+    /* Typographie */
+    --font-family-primary: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-family-heading: 'Poppins', sans-serif;
+    --font-family-body: 'Poppins', sans-serif;
+    
+    /* Tailles de police */
+    --font-size-xs: 0.75rem;      /* 12px */
+    --font-size-sm: 0.875rem;     /* 14px */
+    --font-size-base: 1rem;       /* 16px */
+    --font-size-lg: 1.1rem;       /* 17.6px */
+    --font-size-xl: 1.25rem;      /* 20px */
+    --font-size-2xl: 1.5rem;      /* 24px */
+    --font-size-3xl: 2rem;        /* 32px */
+    --font-size-4xl: 2.5rem;      /* 40px */
+    --font-size-5xl: 3rem;        /* 48px */
+    
+    /* Poids de police */
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    
+    /* Hauteurs de ligne */
+    --line-height-tight: 1.3;
+    --line-height-normal: 1.6;
+    --line-height-relaxed: 1.8;
+    
+    /* Espacements */
+    --spacing-xs: 0.25rem;    /* 4px */
+    --spacing-sm: 0.5rem;     /* 8px */
+    --spacing-md: 1rem;       /* 16px */
+    --spacing-lg: 1.5rem;     /* 24px */
+    --spacing-xl: 2rem;       /* 32px */
+    --spacing-2xl: 2.5rem;    /* 40px */
+    --spacing-3xl: 3rem;      /* 48px */
+    
+    /* Rayons de bordure */
+    --border-radius-sm: 4px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+    --border-radius-full: 50%;
+    
+    /* Ombres */
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.2);
+    --shadow-xl: 0 0 15px rgba(229, 9, 20, 0.3);
+    
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-base: 0.3s ease;
+    --transition-slow: 0.5s ease;
+    
+    /* Z-index */
+    --z-index-dropdown: 100;
+    --z-index-sticky: 100;
+    --z-index-modal: 1000;
+    --z-index-tooltip: 2000;
+    
+    /* Largeurs max */
+    --max-width-container: 1400px;
+    --max-width-content: 1200px;
+    --max-width-search: 500px;
+    
+    /* Breakpoints (pour référence JS) */
+    --breakpoint-sm: 480px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1200px;
+    --breakpoint-2xl: 1400px;
+}
+
